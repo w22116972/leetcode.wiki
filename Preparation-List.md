@@ -1,1 +1,4 @@
-Welcome to the leetcode wiki!
+
+
+2025.04.28
+- 34
